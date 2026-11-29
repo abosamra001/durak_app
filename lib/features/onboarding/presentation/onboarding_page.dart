@@ -5,7 +5,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../app/router/routes.dart';
 import '../../../core/helpers/extensions.dart';
-import '../../../core/helpers/spacer.dart';
+import '../../../core/widgets/spacer.dart';
 import '../../../core/widgets/personal_info_form.dart';
 
 class OnboardingPage extends ConsumerWidget {

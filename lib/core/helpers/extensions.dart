@@ -25,3 +25,7 @@ extension BusinessDateExtension on DateTime {
       '${month.toString().padLeft(2, '0')}-'
       '${day.toString().padLeft(2, '0')}';
 }
+
+extension BusinessDateTimeStartExtension on TimeOfDay {
+  String formateTime() => "$hour:$minute";
+}

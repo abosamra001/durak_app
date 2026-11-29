@@ -4,7 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../core/database/app_database.dart';
 import '../../../../core/helpers/extensions.dart';
-import '../../../../core/helpers/spacer.dart';
+import '../../../../core/widgets/spacer.dart';
 import '../../../../core/providers/queue_controller.dart';
 import '../../../../core/widgets/confirm_dialog.dart';
 import '../../../../core/widgets/more_options_popup.dart';

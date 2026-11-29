@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-import '../../../core/helpers/spacer.dart';
+import '../../../core/widgets/spacer.dart';
 import '../../../core/providers/business_date_provider.dart';
 import 'widgets/app_preference_locale.dart';
 import 'widgets/app_preference_theme.dart';
@@ -27,16 +27,17 @@ class SettingsPage extends ConsumerWidget {
               items: [
                 IconButton(
                   onPressed: () async {
-                    final pickedTime = await showTimePicker(
+                    final current = ref.read(businessDayStartProvider);
+                    final picked = await showTimePicker(
                       context: context,
-                      initialTime: .now(),
+                      initialTime: current,
                     );
-                    if (pickedTime == null) return;
-                    ref
-                        .read(businessDateProvider.notifier)
-                        .setBusinessDate(pickedTime.hour);
+                    if (picked == null) return;
+                    await ref
+                        .read(businessDayStartProvider.notifier)
+                        .set(picked);
                   },
-                  icon: Icon(Icons.timer),
+                  icon: const Icon(Icons.timer),
                 ),
               ],
               cardLabel: 'Business Date',

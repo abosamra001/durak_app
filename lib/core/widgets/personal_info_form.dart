@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/profile_repository.dart';
 import '../helpers/extensions.dart';
-import '../helpers/spacer.dart';
+import 'spacer.dart';
 import '../helpers/validators.dart';
 import '../providers/profile_controller.dart';
 import '../providers/profile_repository_provider.dart';

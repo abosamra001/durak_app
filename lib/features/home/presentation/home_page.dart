@@ -4,7 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/helpers/extensions.dart';
-import '../../../core/helpers/spacer.dart';
+import '../../../core/widgets/spacer.dart';
 import '../../../core/providers/queue_controller.dart';
 import '../../../core/themes/app_colors.dart';
 import '../../../core/widgets/custom_button.dart';

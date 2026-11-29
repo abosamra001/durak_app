@@ -5,7 +5,7 @@ import 'package:table_calendar/table_calendar.dart';
 
 import '../../../core/constants/enums.dart';
 import '../../../core/helpers/extensions.dart';
-import '../../../core/helpers/spacer.dart';
+import '../../../core/widgets/spacer.dart';
 import '../../../core/providers/queue_controller.dart';
 import '../../../core/widgets/more_options_popup.dart';
 import '../providers/calendar_queue_provider.dart';
