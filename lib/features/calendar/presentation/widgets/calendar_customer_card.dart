@@ -3,7 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../core/constants/enums.dart';
 import '../../../../core/helpers/extensions.dart';
-import '../../../../core/helpers/spacer.dart';
+import '../../../../core/widgets/spacer.dart';
 
 class CalendarCustomerCard extends StatelessWidget {
   final String customerName;

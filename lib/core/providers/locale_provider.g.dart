@@ -40,7 +40,7 @@ final class AppLocaleProvider extends $NotifierProvider<AppLocale, Locale> {
   }
 }
 
-String _$appLocaleHash() => r'63dac8768ea56329b113967ce91f33f36ef31bd7';
+String _$appLocaleHash() => r'4b768fff0f84e7eb831b136c2e326080e6364c5a';
 
 abstract class _$AppLocale extends $Notifier<Locale> {
   Locale build();

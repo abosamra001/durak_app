@@ -4,7 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../core/data/profile_repository.dart';
 import '../../../../core/helpers/extensions.dart';
-import '../../../../core/helpers/spacer.dart';
+import '../../../../core/widgets/spacer.dart';
 import '../../../../core/providers/profile_repository_provider.dart';
 import '../../../../core/widgets/personal_info_form.dart';
 import 'settings_card.dart';

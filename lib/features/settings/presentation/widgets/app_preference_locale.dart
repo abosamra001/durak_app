@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../core/helpers/extensions.dart';
-import '../../../../core/helpers/spacer.dart';
+import '../../../../core/widgets/spacer.dart';
 import '../../../../core/providers/locale_provider.dart';
 
 class AppPreferenceLocale extends ConsumerWidget {

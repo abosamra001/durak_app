@@ -4,7 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../core/helpers/extensions.dart';
-import '../../../../core/helpers/spacer.dart';
+import '../../../../core/widgets/spacer.dart';
 import '../../../../core/helpers/validators.dart';
 import '../../../../core/providers/business_date_provider.dart';
 import '../../../../core/widgets/custom_button.dart';
@@ -48,7 +48,7 @@ class _AddNewCutomerDialogState extends ConsumerState<AddNewCutomerDialog> {
     });
   }
 
-  void _submit() {
+  void _submit() async {
     if (!formKey.currentState!.validate()) return;
 
     final notes = notesController.text.trim();
